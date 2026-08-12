@@ -1,0 +1,11 @@
+platform: meru-ctf-2025
+slug: welcome-fl4g
+display_name: "Welcome Fl4g"
+os: null
+difficulty: null
+tags:
+  - misc
+date: "2025-06-14"
+event: null
+competition: "Meru University CTF 2025"
+type: challenge

@@ -1,0 +1,10 @@
+platform: tryhackme
+slug: m-kingdom
+display_name: "mKingdom"
+os: linux
+difficulty: easy
+tags: []
+date: ""
+event: null
+competition: null
+type: machine

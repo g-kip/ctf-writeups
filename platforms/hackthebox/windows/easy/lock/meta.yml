@@ -1,0 +1,10 @@
+platform: hackthebox
+slug: lock
+display_name: "Lock"
+os: windows
+difficulty: easy
+tags: []
+date: ""
+event: null
+competition: null
+type: machine

@@ -1,0 +1,12 @@
+platform: overthewire
+slug: level4
+display_name: "Natas 4"
+os: null
+difficulty: null
+tags:
+  - web
+  - wargame
+date: ""
+event: null
+competition: null
+type: wargame-level

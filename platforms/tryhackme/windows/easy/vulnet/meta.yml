@@ -1,0 +1,12 @@
+platform: tryhackme
+slug: vulnet
+display_name: "VulnNet"
+os: windows
+difficulty: easy
+tags:
+  - smb
+  - active-directory
+date: ""
+event: null
+competition: null
+type: machine

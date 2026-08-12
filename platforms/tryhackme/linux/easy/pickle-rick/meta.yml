@@ -1,0 +1,12 @@
+platform: tryhackme
+slug: pickle-rick
+display_name: "Pickle Rick"
+os: linux
+difficulty: easy
+tags:
+  - web
+  - rce
+date: ""
+event: null
+competition: null
+type: machine

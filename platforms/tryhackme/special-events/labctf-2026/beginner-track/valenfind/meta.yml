@@ -1,0 +1,11 @@
+platform: tryhackme
+slug: valenfind
+display_name: "Valenfind"
+os: null
+difficulty: null
+tags:
+  - web
+date: ""
+event: "LabCTF 2026"
+competition: null
+type: event-challenge

@@ -1,0 +1,12 @@
+platform: hackthebox
+slug: code-part-two
+display_name: "Code Part Two"
+os: linux
+difficulty: easy
+tags:
+  - python
+  - code-injection
+date: ""
+event: null
+competition: null
+type: machine

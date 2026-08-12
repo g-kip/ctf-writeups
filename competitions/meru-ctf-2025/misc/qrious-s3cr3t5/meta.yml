@@ -1,0 +1,12 @@
+platform: meru-ctf-2025
+slug: qrious-s3cr3t5
+display_name: "QRious S3cr3t5"
+os: null
+difficulty: null
+tags:
+  - misc
+  - qr-code
+date: "2025-06-14"
+event: null
+competition: "Meru University CTF 2025"
+type: challenge

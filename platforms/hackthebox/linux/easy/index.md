@@ -1,17 +1,13 @@
-# Beginner Machines – HackTheBox
-This section features beginner-friendly HackTheBox machines designed for **foundational skills in reconnaissance, enumeration, and basic exploitation**.  
+# Easy Linux Machines — HackTheBox
 
-Each machine emphasizes practical learning ideal for newcomers to cybersecurity.
+Beginner-friendly HackTheBox Linux machines focused on foundational skills in reconnaissance, enumeration, and basic exploitation.
 
-## **Linux Machines** ![Linux](https://img.shields.io/badge/OS-Linux-blue)
+## Machines
 
-- [CodePartTwo](./codePartTwo/codePartTwo.md)  
-- [Lame](./lame/lame.md)  
-- [Soulmate](./soulmate/soulmate.md)
+| Machine                                           | Tags                   |
+| ------------------------------------------------- | ---------------------- |
+| [Code Part Two](./code-part-two/code-part-two.md) | python, code-injection |
+| [Lame](./lame/lame.md)                            | samba, cve-2007-2447   |
+| [Soulmate](./soulmate/soulmate.md)                |                        |
 
-## **Windows Machines** ![Windows](https://img.shields.io/badge/OS-Windows-brightgreen)
-
-*No Windows beginner machines completed yet.*  
-*Coming soon…*
-
-More beginner machines will be added as I continue exploring and solving more easy machines.
+More easy Linux machines will be added as I continue exploring.

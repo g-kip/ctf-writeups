@@ -1,0 +1,12 @@
+platform: meru-ctf-2025
+slug: select1v3
+display_name: "Select1v3"
+os: null
+difficulty: null
+tags:
+  - misc
+  - sql
+date: "2025-06-14"
+event: null
+competition: "Meru University CTF 2025"
+type: challenge

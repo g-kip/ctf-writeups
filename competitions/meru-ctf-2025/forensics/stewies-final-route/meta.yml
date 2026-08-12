@@ -1,0 +1,11 @@
+platform: meru-ctf-2025
+slug: stewies-final-route
+display_name: "Stewie's Final Route"
+os: null
+difficulty: null
+tags:
+  - forensics
+date: "2025-06-14"
+event: null
+competition: "Meru University CTF 2025"
+type: challenge

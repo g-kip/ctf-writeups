@@ -9,13 +9,13 @@ ip neigh
 sudo arp-scan -l
 ```
 
-![ip](./assets/ip.png)
+![ip](ctf-writeups/platforms/vulnhub/single/ica/assets/ip.png)
 
 The discovered IP address was 192.168.57.6.
 
 Next, I conducted an nmap scan to enumerate open ports. The scan revealed three open ports: 22 (SSH), 80 (HTTP), and 3306 (MySQL).
 
-![port](./assets/port.png)
+![port](ctf-writeups/platforms/vulnhub/single/ica/assets/port.png)
 
 ---
 
@@ -23,11 +23,11 @@ Next, I conducted an nmap scan to enumerate open ports. The scan revealed three 
 
 Accessing the web server on port 80, I encountered a login screen. At the bottom of the login section, the CMS version was displayed as qdPM 9.2.
 
-![webpage](./assets/webpage.png)
+![webpage](ctf-writeups/platforms/vulnhub/single/ica/assets/webpage.png)
 
 Using searchsploit, I checked for known exploits for qdPM 9.2 and found an exploit related to password exposure.
 
-![searchsploit](./assets/searchsploit.png)
+![searchsploit](ctf-writeups/platforms/vulnhub/single/ica/assets/searchsploit.png)
 
 To review the exploit details, I extracted it with:
 
@@ -35,13 +35,13 @@ To review the exploit details, I extracted it with:
 searchsploit -x php/webapps/50176.txt
 ```
 
-![exploit](./assets/exploit.png)
+![exploit](ctf-writeups/platforms/vulnhub/single/ica/assets/exploit.png)
 
 The exploit directed me to a URL where the database credentials were exposed at: `http://<website>/core/config/databases.yml`
 
 Visiting this URL confirmed the presence of the database configuration file containing plaintext credentials.
 
-![creds](./assets/creds.png)
+![creds](ctf-writeups/platforms/vulnhub/single/ica/assets/creds.png)
 
 The captured credentials were as follows:
 
@@ -60,7 +60,7 @@ mysql -h 192.168.57.6 -u qdpmadmin -p
 # Password: UcVQCMQk2STVeS6J`
 ```
 
-![mysql](./assets/mysql.png)
+![mysql](ctf-writeups/platforms/vulnhub/single/ica/assets/mysql.png)
 
 Listing the databases showed two unique databases: qdpm and staff.
 
@@ -78,9 +78,9 @@ Examining the tables, the user table held usernames, while the login table conta
 
 To correlate passwords with users, I matched the id from the user table to the user_id in the login table.
 
-![users](./assets/users.png)
+![users](ctf-writeups/platforms/vulnhub/single/ica/assets/users.png)
 
-![passwords](./assets/passwords.png)
+![passwords](ctf-writeups/platforms/vulnhub/single/ica/assets/passwords.png)
 
 After sorting, the credentials appeared as:
 
@@ -122,7 +122,7 @@ hydra -L users.txt -P passwd_cracked.txt ssh://192.168.57.6
 
 Hydra confirmed the credentials for Travis.
 
-![hydra](./assets/hydra.png)
+![hydra](ctf-writeups/platforms/vulnhub/single/ica/assets/hydra.png)
 
 I logged in as Travis:
 
@@ -131,7 +131,7 @@ ssh travis@192.168.57.6
 # Password: DJceVy98W28Y7wLg
 ```
 
-![travis](./assets/travis.png)
+![travis](ctf-writeups/platforms/vulnhub/single/ica/assets/travis.png)
 
 Inside Travis' account, I found the user.txt file containing the flag:
 
@@ -165,16 +165,16 @@ ssh dexter@192.168.57.6
 # Password: 7ZwV4qtg42cmUXGX
 ```
 
-![dexter](./assets/dexter.png)
+![dexter](ctf-writeups/platforms/vulnhub/single/ica/assets/dexter.png)
 Inside Dexter's home directory, I found a note referencing a potentially vulnerable executable. This became my next focus.
 
 Running linpeas again, I located the binary in question.
 
-![binary](./assets/binary.png)
+![binary](ctf-writeups/platforms/vulnhub/single/ica/assets/binary.png)
 
 Attempting to run it directly resulted in a permission error.
 
-![get_access](./assets/get_access.png)
+![get_access](ctf-writeups/platforms/vulnhub/single/ica/assets/get_access.png)
 
 ---
 
@@ -188,7 +188,7 @@ strings get_access
 
 The output revealed the binary executed the cat command to read files accessible only by root.
 
-![strings](./assets/strings.png)
+![strings](ctf-writeups/platforms/vulnhub/single/ica/assets/strings.png)
 
 Because the binary called cat by relative path (/usr/bin/cat), I attempted a Relative Path Hijacking attack on this SUID program.
 
@@ -230,11 +230,11 @@ Make the custom cat executable and run the vulnerable binary:
 chmod +x cat   /opt/get_access
 ```
 
-![path-hijacking](./assets/path-hijacking.png)
+![path-hijacking](ctf-writeups/platforms/vulnhub/single/ica/assets/path-hijacking.png)
 
 The shell spawned had root privileges. Since the original cat was replaced, I used more to view the root-only file.
 
-![root](./assets/root.png)
+![root](ctf-writeups/platforms/vulnhub/single/ica/assets/root.png)
 
 The root-only file contained the flag:
 
@@ -250,4 +250,4 @@ export PATH=/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:$PATH
  
 This corrected the issue.
 
-![correction](./assets/correction.png)
+![correction](ctf-writeups/platforms/vulnhub/single/ica/assets/correction.png)

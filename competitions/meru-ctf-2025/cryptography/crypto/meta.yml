@@ -1,0 +1,11 @@
+platform: meru-ctf-2025
+slug: crypto
+display_name: "Crypto"
+os: null
+difficulty: null
+tags:
+  - cryptography
+date: "2025-06-14"
+event: null
+competition: "Meru University CTF 2025"
+type: challenge

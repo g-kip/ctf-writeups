@@ -1,0 +1,14 @@
+platform: vulnhub
+slug: ica
+display_name: "ICA: 1"
+os: linux
+difficulty: medium
+tags:
+  - mysql
+  - ssh
+  - suid
+  - path-hijacking
+date: ""
+event: null
+competition: null
+type: machine

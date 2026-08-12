@@ -1,0 +1,15 @@
+platform: vulnhub
+slug: momentum1
+display_name: "Momentum: 1"
+os: linux
+difficulty: medium
+tags:
+  - xss
+  - aes
+  - redis
+  - port-forwarding
+  - privilege-escalation
+date: ""
+event: null
+competition: null
+type: machine

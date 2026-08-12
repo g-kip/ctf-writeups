@@ -1,0 +1,13 @@
+platform: hackthebox
+slug: lame
+display_name: "Lame"
+os: linux
+difficulty: easy
+tags:
+  - samba
+  - cve-2007-2447
+  - metasploit
+date: ""
+event: null
+competition: null
+type: machine

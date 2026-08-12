@@ -1,0 +1,12 @@
+platform: thehackerslab
+slug: academy
+display_name: "Academy"
+os: linux
+difficulty: beginner
+tags:
+  - web
+  - privilege-escalation
+date: ""
+event: null
+competition: null
+type: machine

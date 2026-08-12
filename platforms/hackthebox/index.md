@@ -1,17 +1,22 @@
-# HackTheBox Writeups¶
-[HackTheBox](https://hs.hackthebox.com/) provides hands‑on cybersecurity labs that reinforce practical exploitation skills.
+# HackTheBox Writeups
 
-This section contains my curated collection of room writeups — structured, concise, and focused on methodology.
+[HackTheBox](https://app.hackthebox.com/) provides hands-on cybersecurity labs that reinforce practical exploitation skills.
 
-## Difficulty Categories¶
-Choose a tier and dive in:
+This section contains my curated collection of machine writeups — structured, concise, and focused on methodology.
 
-- [Easy Machines](./easy/index.md)
-- [Medium Machines](*Coming Soon*)
-- [Hard Machines](*Coming Soon*).
-- [Insane Machines](*Comind Soon*)
+## Linux Machines
 
-This collection grows continuously as I grind more rooms, sharpen skills, and prepare for professional certifications.
+- [Easy](./linux/easy/index.md)
+- Medium *(Coming Soon)*
+- Hard *(Coming Soon)*
+- Insane *(Coming Soon)*
+
+## Windows Machines
+
+- [Easy](./windows/easy/index.md)
+- Medium *(Coming Soon)*
+
+This collection grows continuously as I grind more machines, sharpen skills, and prepare for professional certifications.
 
 ---
 

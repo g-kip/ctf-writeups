@@ -1,0 +1,11 @@
+platform: tryhackme
+slug: hidden-deep-into-my-heart
+display_name: "Hidden Deep Into My Heart"
+os: null
+difficulty: null
+tags:
+  - steganography
+date: ""
+event: "LabCTF 2026"
+competition: null
+type: event-challenge

@@ -1,0 +1,14 @@
+platform: tryhackme
+slug: anonforce
+display_name: "Anonforce"
+os: linux
+difficulty: easy
+tags:
+  - ftp
+  - gpg
+  - john-the-ripper
+  - privilege-escalation
+date: ""
+event: null
+competition: null
+type: machine

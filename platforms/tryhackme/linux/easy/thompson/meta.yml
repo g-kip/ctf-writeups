@@ -1,0 +1,11 @@
+platform: tryhackme
+slug: thompson
+display_name: "Thompson"
+os: linux
+difficulty: easy
+tags:
+  - tomcat
+date: ""
+event: null
+competition: null
+type: machine

@@ -1,0 +1,12 @@
+platform: overthewire
+slug: level3
+display_name: "Natas 3"
+os: null
+difficulty: null
+tags:
+  - web
+  - wargame
+date: ""
+event: null
+competition: null
+type: wargame-level

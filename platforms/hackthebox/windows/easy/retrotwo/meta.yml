@@ -1,0 +1,10 @@
+platform: hackthebox
+slug: retrotwo
+display_name: "Retro Two"
+os: windows
+difficulty: easy
+tags: []
+date: ""
+event: null
+competition: null
+type: machine
